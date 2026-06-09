@@ -1,0 +1,19 @@
+[
+  { "week": 1,  "team": "1998 Broncos",   "record": "14-2",  "rating": 85,   "tag": "Elway rides off with back-to-back titles", "c1": "#FB4F14", "c2": "#002244" },
+  { "week": 2,  "team": "1999 Rams",      "record": "13-3",  "rating": 85.5, "tag": "The Greatest Show on Turf", "c1": "#003594", "c2": "#FFA300" },
+  { "week": 3,  "team": "2013 Seahawks",  "record": "13-3",  "rating": 86,   "tag": "The Legion of Boom", "c1": "#002244", "c2": "#69BE28" },
+  { "week": 4,  "team": "2019 Chiefs",    "record": "12-4",  "rating": 86.5, "tag": "Mahomes' first ring", "c1": "#E31837", "c2": "#FFB81C" },
+  { "week": 5,  "team": "1986 Giants",    "record": "14-2",  "rating": 87,   "tag": "LT and the Big Blue Wrecking Crew", "c1": "#0B2265", "c2": "#A71930" },
+  { "week": 6,  "team": "1996 Packers",   "record": "13-3",  "rating": 87.5, "tag": "Favre and Reggie bring it home", "c1": "#203731", "c2": "#FFB612" },
+  { "week": 7,  "team": "2000 Ravens",    "record": "12-4",  "rating": 88,   "tag": "Greatest defense of the modern era", "c1": "#241773", "c2": "#9E7C0C" },
+  { "week": 8,  "team": "1971 Cowboys",   "record": "11-3",  "rating": 88.5, "tag": "Staubach's Doomsday Defense", "c1": "#003594", "c2": "#869397" },
+  { "week": 9,  "team": "1991 Redskins",  "record": "14-2",  "rating": 89,   "tag": "The Hogs at full power", "c1": "#5A1414", "c2": "#FFB612" },
+  { "week": 10, "team": "1962 Packers",   "record": "13-1",  "rating": 89.5, "tag": "Lombardi's machine", "c1": "#203731", "c2": "#FFB612" },
+  { "week": 11, "team": "1992 Cowboys",   "record": "13-3",  "rating": 90,   "tag": "The Triplets' dynasty begins", "c1": "#003594", "c2": "#869397" },
+  { "week": 12, "team": "1975 Steelers",  "record": "12-2",  "rating": 90.5, "tag": "The Steel Curtain", "c1": "#101820", "c2": "#FFB612" },
+  { "week": 13, "team": "1984 49ers",     "record": "15-1",  "rating": 91,   "tag": "Montana drops 15-1", "c1": "#AA0000", "c2": "#B3995D" },
+  { "week": 14, "team": "1989 49ers",     "record": "14-2",  "rating": 92,   "tag": "Joe and Jerry at their peak", "c1": "#AA0000", "c2": "#B3995D" },
+  { "week": 15, "team": "1972 Dolphins",  "record": "14-0",  "rating": 93,   "tag": "The only perfect season — until yours", "c1": "#008E97", "c2": "#FC4C02" },
+  { "week": 16, "team": "2007 Patriots",  "record": "16-0",  "rating": 94,   "tag": "18-1 wants revenge", "c1": "#002244", "c2": "#C60C30" },
+  { "week": 17, "team": "1985 Bears",     "record": "15-1",  "rating": 95,   "tag": "The Monsters of the Midway. Final boss.", "c1": "#0B162A", "c2": "#C83803" }
+]

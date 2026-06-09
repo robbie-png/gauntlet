@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>THE GAUNTLET — Draft legends. Survive history.</title>
+  <meta name="description" content="Draft 8 all-time NFL legends, then survive the 17 greatest teams in history. Can you go 17-0?" />
+  <meta property="og:title" content="THE GAUNTLET" />
+  <meta property="og:description" content="Draft 8 all-time NFL legends. Survive the 17 greatest teams ever. Go 17-0 or go home." />
+  <meta property="og:image" content="https://robbie-png.github.io/gauntlet/assets/og-image.png" />
+  <meta property="og:url" content="https://robbie-png.github.io/gauntlet/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#101418" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>🏈</text></svg>" />
+</head>
+<body>
+  <div id="grain"></div>
+
+  <!-- TITLE -->
+  <section id="screen-title" class="screen active">
+    <div class="title-wrap">
+      <div class="title-kicker">DRAFT LEGENDS · SURVIVE HISTORY</div>
+      <h1 class="title-logo">THE<br />GAUNTLET</h1>
+      <div class="title-rule"></div>
+      <p class="title-sub">
+        Draft <b>8 all-time legends</b> from random franchises.<br />
+        Then face the <b>17 greatest teams ever</b> — one per week.<br />
+        Win them all. <span class="gold">Go 17–0.</span>
+      </p>
+      <button id="btn-daily" class="btn btn-gold">TODAY'S GAUNTLET <span id="daily-num"></span></button>
+      <button id="btn-free" class="btn btn-ghost">FREE PLAY</button>
+      <div id="title-streak" class="title-streak"></div>
+    </div>
+  </section>
+
+  <!-- DRAFT -->
+  <section id="screen-draft" class="screen">
+    <header class="draft-head">
+      <div class="brand">THE GAUNTLET</div>
+      <div id="round-ind" class="round-ind">ROUND 1 OF 8</div>
+    </header>
+    <div id="roster-rail" class="roster-rail"></div>
+    <div id="franchise-card" class="franchise-card">
+      <div class="fc-inner">
+        <div class="fc-back"><div class="fc-shield">?</div></div>
+        <div class="fc-front">
+          <div id="fc-city" class="fc-city"></div>
+          <div id="fc-name" class="fc-name"></div>
+          <div id="fc-lineage" class="fc-lineage"></div>
+        </div>
+      </div>
+    </div>
+    <div id="candidates" class="candidates"></div>
+    <button id="draft-confirm" class="draft-confirm"></button>
+  </section>
+
+  <!-- SEASON -->
+  <section id="screen-season" class="screen">
+    <header class="draft-head">
+      <div class="brand">THE GAUNTLET</div>
+      <div id="team-rating" class="round-ind"></div>
+    </header>
+    <div id="season-intro" class="season-intro">
+      <div class="si-label">YOUR LEGENDS ARE READY</div>
+      <div id="final-roster" class="final-roster"></div>
+      <div id="composite-line" class="composite-line"></div>
+      <button id="btn-run" class="btn btn-gold">RUN THE GAUNTLET</button>
+    </div>
+    <div id="season-ticker" class="season-ticker"></div>
+  </section>
+
+  <!-- RESULT -->
+  <section id="screen-result" class="screen">
+    <div class="result-wrap">
+      <div id="result-stamp" class="result-stamp"></div>
+      <div id="result-record" class="result-record"></div>
+      <div id="result-line" class="result-line"></div>
+      <div id="result-grid" class="result-grid"></div>
+      <button id="btn-share" class="btn btn-gold">SHARE RESULT</button>
+      <button id="btn-again" class="btn btn-ghost">RUN IT BACK</button>
+      <div id="result-stats" class="result-stats"></div>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
