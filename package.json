@@ -2,12 +2,14 @@
   "name": "gauntlet",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
   "directories": {
     "test": "test"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node build/build.mjs",
+    "balance": "node build/balance.mjs",
+    "test": "node --test test/",
+    "shoot": "node tools/shoot.mjs"
   },
   "repository": {
     "type": "git",
@@ -16,12 +18,13 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/robbie-png/gauntlet/issues"
   },
   "homepage": "https://github.com/robbie-png/gauntlet#readme",
   "devDependencies": {
     "playwright": "^1.60.0"
-  }
+  },
+  "private": true
 }

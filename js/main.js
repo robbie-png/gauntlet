@@ -135,8 +135,23 @@ async function runSeason() {
 }
 
 // ---------- result ----------
+function confetti() {
+  for (let i = 0; i < 60; i++) {
+    const d = document.createElement('div');
+    d.className = 'confetti';
+    d.style.left = Math.random() * 100 + 'vw';
+    d.style.background = ['#e8c14b', '#c9a227', '#f2e9d8', '#4f9e63'][i % 4];
+    d.style.animationDelay = Math.random() * 2.5 + 's';
+    d.style.animationDuration = 2.6 + Math.random() * 2 + 's';
+    document.body.appendChild(d);
+    setTimeout(() => d.remove(), 6000);
+  }
+}
+
 function showResult(result, stats, replay = null) {
+  state.replayMode = !!replay;
   show('screen-result');
+  if (result.perfect && !replay) confetti();
   const stamp = $('result-stamp');
   if (result.perfect) {
     stamp.className = 'result-stamp perfect';
@@ -204,8 +219,11 @@ async function boot() {
   $('btn-run').addEventListener('click', runSeason);
   $('btn-share').addEventListener('click', () => doShare(shareText(state, state.result), toast));
   $('btn-again').addEventListener('click', () => {
+    const wasReplay = state.replayMode;
+    state.replayMode = false;
     history.replaceState(null, '', location.pathname);
-    show('screen-title');
+    if (wasReplay) startGame('daily');
+    else show('screen-title');
   });
   if (tryReplay()) return;
   show('screen-title');

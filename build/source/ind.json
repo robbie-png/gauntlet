@@ -1,0 +1,445 @@
+{
+ "franchise": "ind",
+ "players": [
+  {
+   "id": "johnny-unitas",
+   "name": "Johnny Unitas",
+   "slot": "QB",
+   "years": "1956–1972",
+   "hof": true,
+   "ap1": 5,
+   "proBowls": 10,
+   "mvps": 3,
+   "titles": 4,
+   "nudge": 2,
+   "stats": [
+    "40,239 pass yds",
+    "290 pass TD",
+    "47-game TD pass streak"
+   ],
+   "blurb": "The original master quarterback",
+   "verified": true
+  },
+  {
+   "id": "peyton-manning",
+   "name": "Peyton Manning",
+   "slot": "QB",
+   "years": "1998–2011",
+   "hof": true,
+   "ap1": 7,
+   "proBowls": 14,
+   "mvps": 7,
+   "titles": 1,
+   "nudge": 2,
+   "stats": [
+    "71,940 career pass yds",
+    "539 pass TD",
+    "Record 5 NFL MVPs"
+   ],
+   "blurb": "Ran the offense from the line",
+   "verified": true
+  },
+  {
+   "id": "andrew-luck",
+   "name": "Andrew Luck",
+   "slot": "QB",
+   "years": "2012–2018",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 4,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "23,671 pass yds",
+    "Led NFL with 40 TD (2014)"
+   ],
+   "blurb": "Comet that left too soon",
+   "verified": true
+  },
+  {
+   "id": "edgerrin-james",
+   "name": "Edgerrin James",
+   "slot": "RB",
+   "years": "1999–2005",
+   "hof": true,
+   "ap1": 3,
+   "proBowls": 4,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "12,246 career rush yds",
+    "80 rush TD",
+    "2× NFL rushing champ"
+   ],
+   "blurb": "Dreads, pass-blocking, downhill speed",
+   "verified": true
+  },
+  {
+   "id": "lenny-moore",
+   "name": "Lenny Moore",
+   "slot": "RB",
+   "years": "1956–1967",
+   "hof": true,
+   "ap1": 5,
+   "proBowls": 7,
+   "mvps": 1,
+   "titles": 2,
+   "nudge": 1,
+   "stats": [
+    "11,213 scrimmage yds",
+    "111 total TD",
+    "Only player with 40+ TD rushing and receiving"
+   ],
+   "blurb": "Scored from anywhere on the field",
+   "verified": true
+  },
+  {
+   "id": "jonathan-taylor",
+   "name": "Jonathan Taylor",
+   "slot": "RB",
+   "years": "2020–present",
+   "hof": false,
+   "ap1": 1,
+   "proBowls": 3,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "7,598 rush yds through 2025",
+    "Led NFL with 1,811 rush yds (2021)"
+   ],
+   "blurb": "Workhorse of the modern Colts",
+   "verified": true
+  },
+  {
+   "id": "marvin-harrison",
+   "name": "Marvin Harrison",
+   "slot": "WR",
+   "years": "1996–2008",
+   "hof": true,
+   "ap1": 3,
+   "proBowls": 8,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 1,
+   "stats": [
+    "1,102 receptions",
+    "14,580 rec yds",
+    "NFL-record 143 catches in 2002"
+   ],
+   "blurb": "Silent, surgical route machine",
+   "verified": true
+  },
+  {
+   "id": "reggie-wayne",
+   "name": "Reggie Wayne",
+   "slot": "WR",
+   "years": "2001–2014",
+   "hof": false,
+   "ap1": 1,
+   "proBowls": 6,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 0,
+   "stats": [
+    "1,070 receptions",
+    "14,345 rec yds"
+   ],
+   "blurb": "Fourteen years of flawless craft",
+   "verified": true
+  },
+  {
+   "id": "raymond-berry",
+   "name": "Raymond Berry",
+   "slot": "WR",
+   "years": "1955–1967",
+   "hof": true,
+   "ap1": 3,
+   "proBowls": 6,
+   "mvps": 0,
+   "titles": 2,
+   "nudge": 1,
+   "stats": [
+    "631 receptions",
+    "9,275 rec yds",
+    "12 catches in the '58 title game"
+   ],
+   "blurb": "Twentieth-round pick, magnet hands",
+   "verified": true
+  },
+  {
+   "id": "john-mackey",
+   "name": "John Mackey",
+   "slot": "TE",
+   "years": "1963–1971",
+   "hof": true,
+   "ap1": 3,
+   "proBowls": 5,
+   "mvps": 0,
+   "titles": 2,
+   "nudge": 1,
+   "stats": [
+    "5,236 rec yds",
+    "75-yd TD in Super Bowl V"
+   ],
+   "blurb": "Made tight end a weapon",
+   "verified": true
+  },
+  {
+   "id": "dallas-clark",
+   "name": "Dallas Clark",
+   "slot": "TE",
+   "years": "2003–2011",
+   "hof": false,
+   "ap1": 1,
+   "proBowls": 1,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 0,
+   "stats": [
+    "505 career receptions",
+    "100 catches in 2009"
+   ],
+   "blurb": "Manning's favorite mismatch inside",
+   "verified": true
+  },
+  {
+   "id": "jack-doyle",
+   "name": "Jack Doyle",
+   "slot": "TE",
+   "years": "2013–2021",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 2,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "295 receptions",
+    "2,729 rec yds"
+   ],
+   "blurb": "Homegrown, dependable Indiana hands",
+   "verified": true
+  },
+  {
+   "id": "jim-parker",
+   "name": "Jim Parker",
+   "slot": "OL",
+   "years": "1957–1967",
+   "hof": true,
+   "ap1": 8,
+   "proBowls": 8,
+   "mvps": 0,
+   "titles": 2,
+   "nudge": 2,
+   "stats": [
+    "8× First-team All-Pro",
+    "First full-time O-lineman in the Hall"
+   ],
+   "blurb": "Best pure pass-blocker who lived",
+   "verified": true
+  },
+  {
+   "id": "quenton-nelson",
+   "name": "Quenton Nelson",
+   "slot": "OL",
+   "years": "2018–present",
+   "hof": false,
+   "ap1": 3,
+   "proBowls": 8,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "8× Pro Bowl in 8 seasons",
+    "3× First-team All-Pro"
+   ],
+   "blurb": "Pancake artist at left guard",
+   "verified": true
+  },
+  {
+   "id": "jeff-saturday",
+   "name": "Jeff Saturday",
+   "slot": "OL",
+   "years": "1999–2011",
+   "hof": false,
+   "ap1": 2,
+   "proBowls": 6,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 0,
+   "stats": [
+    "2× First-team All-Pro",
+    "188 starts for the Colts"
+   ],
+   "blurb": "Undrafted center, Manning's co-pilot",
+   "verified": true
+  },
+  {
+   "id": "gino-marchetti",
+   "name": "Gino Marchetti",
+   "slot": "DF",
+   "years": "1953–1966",
+   "hof": true,
+   "ap1": 9,
+   "proBowls": 11,
+   "mvps": 0,
+   "titles": 2,
+   "nudge": 2,
+   "stats": [
+    "9× First-team All-Pro",
+    "Named top DE of NFL's first 50 years"
+   ],
+   "blurb": "Pass rush before sacks counted",
+   "verified": true
+  },
+  {
+   "id": "art-donovan",
+   "name": "Art Donovan",
+   "slot": "DF",
+   "years": "1953–1961",
+   "hof": true,
+   "ap1": 4,
+   "proBowls": 5,
+   "mvps": 0,
+   "titles": 2,
+   "nudge": 1,
+   "stats": [
+    "4× First-team All-Pro",
+    "Anchored back-to-back title lines"
+   ],
+   "blurb": "Beloved bulldozer in the middle",
+   "verified": true
+  },
+  {
+   "id": "dwight-freeney",
+   "name": "Dwight Freeney",
+   "slot": "DF",
+   "years": "2002–2012",
+   "hof": true,
+   "ap1": 3,
+   "proBowls": 7,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 0,
+   "stats": [
+    "125.5 career sacks",
+    "Rookie-record 9 forced fumbles"
+   ],
+   "blurb": "Speed and spin off the edge",
+   "verified": true
+  },
+  {
+   "id": "bobby-boyd",
+   "name": "Bobby Boyd",
+   "slot": "DB",
+   "years": "1960–1968",
+   "hof": false,
+   "ap1": 3,
+   "proBowls": 2,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 1,
+   "stats": [
+    "57 career INT",
+    "1960s All-Decade Team"
+   ],
+   "blurb": "Ballhawk the Hall forgot",
+   "verified": true
+  },
+  {
+   "id": "antoine-bethea",
+   "name": "Antoine Bethea",
+   "slot": "DB",
+   "years": "2006–2013",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 3,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 0,
+   "stats": [
+    "25 career INT",
+    "1,333 career tackles"
+   ],
+   "blurb": "Sixth-round find, decade of tackles",
+   "verified": true
+  },
+  {
+   "id": "vontae-davis",
+   "name": "Vontae Davis",
+   "slot": "DB",
+   "years": "2012–2017",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 2,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "22 career INT"
+   ],
+   "blurb": "Shutdown island in Indianapolis",
+   "verified": true
+  },
+  {
+   "id": "tony-dungy",
+   "name": "Tony Dungy",
+   "slot": "COACH",
+   "years": "2002–2008",
+   "hof": true,
+   "ap1": 0,
+   "proBowls": 0,
+   "mvps": 0,
+   "titles": 1,
+   "winPct": 0.668,
+   "nudge": 0,
+   "stats": [
+    "139–69 career record",
+    "First Black HC to win a Super Bowl"
+   ],
+   "blurb": "Calm builder of champions",
+   "verified": true
+  },
+  {
+   "ap1": 0,
+   "proBowls": 0,
+   "mvps": 0,
+   "nudge": 0,
+   "verified": true,
+   "id": "don-mccafferty",
+   "name": "Don McCafferty",
+   "slot": "COACH",
+   "years": "1970–1972",
+   "hof": false,
+   "titles": 1,
+   "winPct": 0.617,
+   "stats": [
+    "28–17–2 (.617)",
+    "Won Super Bowl V"
+   ],
+   "blurb": "Rookie coach, instant champion"
+  },
+  {
+   "ap1": 0,
+   "proBowls": 0,
+   "mvps": 0,
+   "nudge": 0,
+   "verified": true,
+   "id": "jim-caldwell",
+   "name": "Jim Caldwell",
+   "slot": "COACH",
+   "years": "2009–2011",
+   "hof": false,
+   "titles": 0,
+   "winPct": 0.542,
+   "stats": [
+    "64–54 (.542)",
+    "14–0 start in 2009"
+   ],
+   "blurb": "Steady hand of the Manning era"
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "franchise": "nyg",
+ "players": [
+  {
+   "id": "eli-manning",
+   "name": "Eli Manning",
+   "slot": "QB",
+   "years": "2004–2019",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 4,
+   "mvps": 0,
+   "titles": 2,
+   "nudge": 1,
+   "stats": [
+    "57,023 pass yds",
+    "366 pass TD",
+    "2× Super Bowl MVP"
+   ],
+   "blurb": "Beat 18–0 perfection. Twice toppled Brady.",
+   "verified": true
+  },
+  {
+   "id": "phil-simms",
+   "name": "Phil Simms",
+   "slot": "QB",
+   "years": "1979–1993",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 2,
+   "mvps": 0,
+   "titles": 2,
+   "nudge": 0,
+   "stats": [
+    "33,462 pass yds",
+    "22-of-25 in SB XXI"
+   ],
+   "blurb": "Near-perfect on the biggest night.",
+   "verified": true
+  },
+  {
+   "id": "charlie-conerly",
+   "name": "Charlie Conerly",
+   "slot": "QB",
+   "years": "1948–1961",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 2,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 0,
+   "stats": [
+    "19,488 pass yds",
+    "173 pass TD"
+   ],
+   "blurb": "Marlboro Man won the '56 title.",
+   "verified": true
+  },
+  {
+   "id": "frank-gifford",
+   "name": "Frank Gifford",
+   "slot": "RB",
+   "years": "1952–1960, 1962–1964",
+   "hof": true,
+   "ap1": 6,
+   "proBowls": 8,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 1,
+   "stats": [
+    "9,043 yds from scrimmage",
+    "77 total TD",
+    "1956 NFL MVP (UPI)"
+   ],
+   "blurb": "Both ways, both eras, all glamour.",
+   "verified": true
+  },
+  {
+   "id": "tiki-barber",
+   "name": "Tiki Barber",
+   "slot": "RB",
+   "years": "1997–2006",
+   "hof": false,
+   "ap1": 1,
+   "proBowls": 3,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "10,449 rush yds",
+    "55 rush TD"
+   ],
+   "blurb": "Franchise rushing king, fumbles fixed.",
+   "verified": true
+  },
+  {
+   "ap1": 1,
+   "proBowls": 2,
+   "mvps": 0,
+   "nudge": 0,
+   "verified": true,
+   "id": "joe-morris",
+   "name": "Joe Morris",
+   "slot": "RB",
+   "years": "1982–1988",
+   "hof": false,
+   "titles": 1,
+   "stats": [
+    "5,585 rush yds",
+    "21 rush TD in 1985"
+   ],
+   "blurb": "Engine of the 86 champs"
+  },
+  {
+   "id": "odell-beckham-jr",
+   "name": "Odell Beckham Jr.",
+   "slot": "WR",
+   "years": "2014–2018, 2026–present",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 3,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "575 receptions",
+    "7,987 rec yds",
+    "59 rec TD"
+   ],
+   "blurb": "One hand, instant immortality.",
+   "verified": true
+  },
+  {
+   "id": "amani-toomer",
+   "name": "Amani Toomer",
+   "slot": "WR",
+   "years": "1996–2008",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 0,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 0,
+   "stats": [
+    "668 receptions",
+    "9,497 rec yds"
+   ],
+   "blurb": "Franchise receiving records, zero fuss.",
+   "verified": true
+  },
+  {
+   "id": "del-shofner",
+   "name": "Del Shofner",
+   "slot": "WR",
+   "years": "1961–1967",
+   "hof": false,
+   "ap1": 5,
+   "proBowls": 5,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "6,470 rec yds",
+    "51 rec TD"
+   ],
+   "blurb": "First Giant to 1,000 yards.",
+   "verified": true
+  },
+  {
+   "id": "mark-bavaro",
+   "name": "Mark Bavaro",
+   "slot": "TE",
+   "years": "1985–1990",
+   "hof": false,
+   "ap1": 2,
+   "proBowls": 2,
+   "mvps": 0,
+   "titles": 2,
+   "nudge": 0,
+   "stats": [
+    "351 receptions",
+    "4,733 rec yds"
+   ],
+   "blurb": "Dragged half the 49ers downfield.",
+   "verified": true
+  },
+  {
+   "id": "jeremy-shockey",
+   "name": "Jeremy Shockey",
+   "slot": "TE",
+   "years": "2002–2007",
+   "hof": false,
+   "ap1": 1,
+   "proBowls": 4,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 0,
+   "stats": [
+    "547 career receptions",
+    "6,143 career rec yds"
+   ],
+   "blurb": "Rookie All-Pro with attitude.",
+   "verified": true
+  },
+  {
+   "id": "bob-tucker",
+   "name": "Bob Tucker",
+   "slot": "TE",
+   "years": "1970–1977",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 0,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "422 receptions",
+    "First TE to lead NFL in catches"
+   ],
+   "blurb": "Bright spot of lean years.",
+   "verified": true
+  },
+  {
+   "id": "roosevelt-brown",
+   "name": "Roosevelt Brown",
+   "slot": "OL",
+   "years": "1953–1965",
+   "hof": true,
+   "ap1": 8,
+   "proBowls": 9,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 1,
+   "stats": [
+    "8× First-team All-Pro",
+    "27th-round pick to Canton"
+   ],
+   "blurb": "Greatest draft steal ever made.",
+   "verified": true
+  },
+  {
+   "id": "mel-hein",
+   "name": "Mel Hein",
+   "slot": "OL",
+   "years": "1931–1945",
+   "hof": true,
+   "ap1": 8,
+   "proBowls": 0,
+   "mvps": 1,
+   "titles": 2,
+   "nudge": 2,
+   "stats": [
+    "8 straight First-team All-Pros",
+    "Only OL to win NFL MVP",
+    "Never missed a game in 15 years"
+   ],
+   "blurb": "Sixty minutes, every single Sunday.",
+   "verified": true
+  },
+  {
+   "id": "chris-snee",
+   "name": "Chris Snee",
+   "slot": "OL",
+   "years": "2004–2013",
+   "hof": false,
+   "ap1": 1,
+   "proBowls": 4,
+   "mvps": 0,
+   "titles": 2,
+   "nudge": 0,
+   "stats": [
+    "4× Pro Bowl",
+    "1× First-team All-Pro"
+   ],
+   "blurb": "Anchored both Manning title lines.",
+   "verified": true
+  },
+  {
+   "id": "lawrence-taylor",
+   "name": "Lawrence Taylor",
+   "slot": "DF",
+   "years": "1981–1993",
+   "hof": true,
+   "ap1": 8,
+   "proBowls": 10,
+   "mvps": 4,
+   "titles": 2,
+   "nudge": 2,
+   "stats": [
+    "132.5 official sacks",
+    "1986 MVP",
+    "3× Defensive Player of the Year"
+   ],
+   "blurb": "Rewrote how defense gets played.",
+   "verified": true
+  },
+  {
+   "id": "michael-strahan",
+   "name": "Michael Strahan",
+   "slot": "DF",
+   "years": "1993–2007",
+   "hof": true,
+   "ap1": 4,
+   "proBowls": 7,
+   "mvps": 1,
+   "titles": 1,
+   "nudge": 1,
+   "stats": [
+    "141.5 career sacks",
+    "22.5 in 2001, NFL record"
+   ],
+   "blurb": "Gap-toothed grin, record sack season.",
+   "verified": true
+  },
+  {
+   "id": "harry-carson",
+   "name": "Harry Carson",
+   "slot": "DF",
+   "years": "1976–1988",
+   "hof": true,
+   "ap1": 0,
+   "proBowls": 9,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 0,
+   "stats": [
+    "9× Pro Bowl",
+    "Captain of the '86 champs"
+   ],
+   "blurb": "Invented the Gatorade bath.",
+   "verified": true
+  },
+  {
+   "id": "emlen-tunnell",
+   "name": "Emlen Tunnell",
+   "slot": "DB",
+   "years": "1948–1958",
+   "hof": true,
+   "ap1": 6,
+   "proBowls": 9,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 1,
+   "stats": [
+    "79 career INT",
+    "First Black Hall of Famer"
+   ],
+   "blurb": "Offense on defense, decades early.",
+   "verified": true
+  },
+  {
+   "id": "jimmy-patton",
+   "name": "Jimmy Patton",
+   "slot": "DB",
+   "years": "1955–1966",
+   "hof": false,
+   "ap1": 5,
+   "proBowls": 5,
+   "mvps": 0,
+   "titles": 1,
+   "nudge": 0,
+   "stats": [
+    "52 career INT",
+    "5 straight All-Pro seasons"
+   ],
+   "blurb": "Canton's most overlooked ballhawk.",
+   "verified": true
+  },
+  {
+   "id": "mark-haynes",
+   "name": "Mark Haynes",
+   "slot": "DB",
+   "years": "1980–1985",
+   "hof": false,
+   "ap1": 2,
+   "proBowls": 3,
+   "mvps": 0,
+   "titles": 0,
+   "nudge": 0,
+   "stats": [
+    "17 career INT",
+    "2× First-team All-Pro"
+   ],
+   "blurb": "Shutdown corner before the term.",
+   "verified": true
+  },
+  {
+   "id": "bill-parcells",
+   "name": "Bill Parcells",
+   "slot": "COACH",
+   "years": "1983–1990",
+   "hof": true,
+   "ap1": 0,
+   "proBowls": 0,
+   "mvps": 0,
+   "titles": 2,
+   "winPct": 0.569,
+   "nudge": 1,
+   "stats": [
+    "172–130–1 career record",
+    "2 titles with Big Blue"
+   ],
+   "blurb": "You are what your record says.",
+   "verified": true
+  },
+  {
+   "id": "tom-coughlin",
+   "name": "Tom Coughlin",
+   "slot": "COACH",
+   "years": "2004–2015",
+   "hof": false,
+   "ap1": 0,
+   "proBowls": 0,
+   "mvps": 0,
+   "titles": 2,
+   "winPct": 0.537,
+   "nudge": 0,
+   "stats": [
+    "182–157 career record",
+    "Twice beat dynasty Patriots"
+   ],
+   "blurb": "Five minutes early is late.",
+   "verified": true
+  },
+  {
+   "id": "steve-owen",
+   "name": "Steve Owen",
+   "slot": "COACH",
+   "years": "1931–1953",
+   "hof": true,
+   "ap1": 0,
+   "proBowls": 0,
+   "mvps": 0,
+   "titles": 2,
+   "winPct": 0.598,
+   "nudge": 1,
+   "stats": [
+    "153–100–17 record",
+    "23 straight seasons",
+    "Invented the umbrella defense"
+   ],
+   "blurb": "Sneakers game mastermind.",
+   "verified": true
+  }
+ ]
+}

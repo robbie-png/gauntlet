@@ -6,8 +6,9 @@ import { rngFromString, seededShuffle, mulberry32 } from '../js/rng.js';
 const mkRoster = (rating) =>
   Object.fromEntries(SLOTS.map((s, i) => [s, { id: `p${i}`, rating }]));
 
+// mirrors data/opponents.json: 79 -> 91 in 0.75 steps
 const opponents = Array.from({ length: 17 }, (_, i) => ({
-  week: i + 1, team: `Opp ${i + 1}`, rating: 85 + i * 0.625,
+  week: i + 1, team: `Opp ${i + 1}`, rating: 79 + i * 0.75,
 }));
 
 test('slot weights sum to 1', () => {
@@ -25,13 +26,12 @@ test('winProb is 0.5 at equal ratings and monotonic', () => {
   assert.ok(winProb(85, 90) < 0.5);
 });
 
-test('dream team 17-0 chance lands in the 25-50% target band', () => {
-  const p = perfectProb(97.5, opponents);
-  assert.ok(p > 0.25 && p < 0.5, `got ${p}`);
-});
-
-test('mediocre roster is hopeless', () => {
-  assert.ok(perfectProb(88, opponents) < 0.001);
+test('balance curve: lucky-elite draft converts, average does not', () => {
+  const elite = perfectProb(93, opponents); // best-case franchise luck + perfect picks
+  assert.ok(elite > 0.2 && elite < 0.45, `93 -> ${elite}`);
+  const great = perfectProb(91, opponents);
+  assert.ok(great > 0.03 && great < 0.12, `91 -> ${great}`);
+  assert.ok(perfectProb(87, opponents) < 0.001, 'mediocre must be hopeless');
 });
 
 test('season sim is deterministic for the same roster and seed', () => {
