@@ -44,17 +44,17 @@ No framework, no build step for the site itself. Node-only repo.
 
 ## Task checklist
 
-1. [ ] Scaffold `~/Claude/gauntlet`, git init, create public repo `robbie-png/gauntlet`, copy this plan in as `plan.md` (maintain checkboxes per CLAUDE.md plan workflow)
-2. [ ] `franchises.json` (32 lineages + team colors) and `opponents.json` (17 greatest teams, rated 85–95, ordered easy→hard)
-3. [ ] Curate `build/source/*.json` via parallel fan-out agents (one per ~4 franchises): top legends per slot with honors + headline stats
-4. [ ] `build/verify.mjs` — Wikipedia spot-verification of honors (the rating inputs); fix flagged entries
-5. [ ] `build/build.mjs` — hard-fail unless every franchise has ≥3 candidates per slot; emit `data/players.json`
-6. [ ] `js/rng.js` + `js/sim.js` (pure functions) + node unit tests + `balance.mjs`; tune scale/weights/opponent ratings to hit 17-0 targets (optimal ~30-45%, random <0.5%)
-7. [ ] Draft UI + season-ticker UI + share flow, mobile-first
-8. [ ] **Design loop:** Playwright (npx, free — verified) iPhone-viewport + desktop screenshots at every UI milestone; review as a designer, iterate until polished; also scripted E2E click-through
-9. [ ] OG tags + generate `og-image.png` (1200×630, absolute URL); deploy GitHub Pages; verify live URL + `curl` the OG tags
-10. [ ] Delight extras: streak/localStorage, "Gauntlet #N" daily numbering, share text like `THE GAUNTLET #3 — 14-3 🟩🟩🟩🟥… <link>`
-11. [ ] Send the finished link to Robbie's own iMessage via Messages/AppleScript (one-click test of the preview card); if that fails, leave the ready-to-paste share text in the final summary
+1. [x] Scaffold `~/Claude/gauntlet`, git init, create public repo `robbie-png/gauntlet`, copy this plan in as `plan.md` (maintain checkboxes per CLAUDE.md plan workflow)
+2. [x] `franchises.json` (32 lineages + team colors) and `opponents.json` (17 greatest teams, rated 85–95, ordered easy→hard)
+3. [x] Curate `build/source/*.json` via parallel fan-out agents (one per ~4 franchises): top legends per slot with honors + headline stats
+4. [x] `build/verify.mjs` — Wikipedia spot-verification of honors (the rating inputs); fix flagged entries
+5. [x] `build/build.mjs` — hard-fail unless every franchise has ≥3 candidates per slot; emit `data/players.json`
+6. [x] `js/rng.js` + `js/sim.js` (pure functions) + node unit tests + `balance.mjs`; tune scale/weights/opponent ratings to hit 17-0 targets (optimal ~30-45%, random <0.5%)
+7. [x] Draft UI + season-ticker UI + share flow, mobile-first
+8. [x] **Design loop:** Playwright (npx, free — verified) iPhone-viewport + desktop screenshots at every UI milestone; review as a designer, iterate until polished; also scripted E2E click-through
+9. [x] OG tags + generate `og-image.png` (1200×630, absolute URL); deploy GitHub Pages; verify live URL + `curl` the OG tags
+10. [x] Delight extras: streak/localStorage, "Gauntlet #N" daily numbering, share text like `THE GAUNTLET #3 — 14-3 🟩🟩🟩🟥… <link>`
+11. [x] Send the finished link to Robbie's own iMessage via Messages/AppleScript (one-click test of the preview card); if that fails, leave the ready-to-paste share text in the final summary
 
 ## Failure modes addressed
 
